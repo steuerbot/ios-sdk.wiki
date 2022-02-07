@@ -15,31 +15,40 @@ All colors are optional and will fallback to the Steuerbot-theme.
 #### Following colors can be defined:
 
 **gray:** used throughout components and for backgrounds
-[[examples/styling/gray.jpg]]
 
-**primary:** this is your brand color, the main color used in the integration (default: purple)
-[[examples/styling/primary.jpg]]
+<img src="https://github.com/steuerbot/ios-sdk/wiki/examples/styling/gray.jpg" width=480>
+
+**primary:** this is your brand color, the main color used in the integration. `primary80` should represent your main brand color. (default: purple)
+
+<img src="https://github.com/steuerbot/ios-sdk/wiki/examples/styling/primary.jpg" width=480>
 
 **accentCold:** accent colors, e.g. used for edit mode (default: cyan)
-[[examples/styling/accentCold.jpg]]
+
+<img src="https://github.com/steuerbot/ios-sdk/wiki/examples/styling/accentCold.jpg" width=480>
 
 **info:** Marks special information (default: blue)
-[[examples/styling/info.jpg]]
+
+<img src="https://github.com/steuerbot/ios-sdk/wiki/examples/styling/info.jpg" width=480>
 
 **success:** Indicates if a action or a state was/is successfull (default: green)
-[[examples/styling/success.jpg]]
+
+<img src="https://github.com/steuerbot/ios-sdk/wiki/examples/styling/success.jpg" width=480>
 
 **warning:** Informs the user that there es something unexpected happening (default: orange)
-[[examples/styling/warning.jpg]]
+
+<img src="https://github.com/steuerbot/ios-sdk/wiki/examples/styling/warning.jpg" width=480>
 
 **danger:** Will show the user if some error occured. Mustly indicates, that user interaction is needed. (default: red)
-[[examples/styling/danger.jpg]]
+
+<img src="https://github.com/steuerbot/ios-sdk/wiki/examples/styling/danger.jpg" width=480>
 
 **debug:** Marks debug-information for the developer (default: pink)
-[[examples/styling/debug.jpg]]
+
+<img src="https://github.com/steuerbot/ios-sdk/wiki/examples/styling/debug.jpg" width=480>
 
 **notice:** highlight colors
-[[examples/styling/notice.jpg]]
+
+<img src="https://github.com/steuerbot/ios-sdk/wiki/examples/styling/notice.jpg" width=480>
 
 ### Text
 
