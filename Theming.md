@@ -1,8 +1,21 @@
 ## How to set a theme
-You can set your own custom themes! Only a light one, a dark one or both. The following functions expect JSON strings.
+The SteuerbotSDK can be initialized using custom Themes. You either can set a single dark or light theme (it will then be used in dark and light mode). Or you can specify both, a dark theme and a light theme, which will then be toggled by the system appereance. 
+
+Themes are defined by a JSON string and have to be passed while initializing the SDK:
+
+```swift
+SteuerbotSDK(
+  partnerId: "your-partner-id",
+  .
+  .
+  .
+  lightTheme: "{name: 'myDarkTheme'; colors: { .... };}"
+  darkTheme: "{name: 'myLightTheme'; colors: { .... };}"
+  )
+```
 
 ## How to build a theme
-This is the specification of a theme. All fields are optional. Customize as you want.
+This is the structur which specifies a theme. All fields are optional and will fallback to the Steuerbot-Theme. Customize as you want.
 
 ### Colors
 
