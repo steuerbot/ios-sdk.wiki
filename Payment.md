@@ -1,5 +1,3 @@
-# Payment
-
 When the user has finished his declaration, he gets guided through the payment and submit process within the SDK. If the declaration is free (e.g. return under 100 €), he can directly submit the declaration.
 
 If the user has to pay, a deeplink gets triggered at some certain point. The deeplink should trigger a payment process on your side, which then, after successful payment triggers the `paymentSuccess`-Action.

@@ -1,4 +1,3 @@
-# Initialization
 ## Basic Initialization:
 
 Example:

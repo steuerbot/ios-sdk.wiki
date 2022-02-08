@@ -1,5 +1,3 @@
-# Installation
-
 ### Add the Swift Package to your Project
 Add the package by selecting `File` → `Add Packages…` in Xcode’s menu bar. Search for the Steuerbot SDK using the repo's URL:
 

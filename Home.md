@@ -1,5 +1,3 @@
-# Steuerbot SDK - iOS
-
 The Steuerbot SDK enables third party apps to integrate Steuerbots tax filing functionality in their own apps.
 
 Let your users declare their tax declaration in minutes!

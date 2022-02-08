@@ -1,5 +1,3 @@
-# Actions
-
 Actions can be triggered while initializing the SDK, or at runtime by calling following function:
 
 ```swift
